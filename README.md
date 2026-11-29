@@ -90,12 +90,7 @@ Forecast monthly sales for a retail store to support:
 
 ---
 
-## 🧠 Author
 
-**Name:** Muhammad Zamin  
-**Internship:** 25-Day Data Science Internship  
-**LinkedIn:** https://www.linkedin.com/in/muhammad-zamin-datascience-professional 
-**GitHub:** https://github.com/muhammad-zamin
 
 ---
 
